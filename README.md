@@ -77,4 +77,4 @@ This project was developed for the **Computer Programming** course to practice o
 
 **Nattawut Prasong**
 
-*C++ Project • Academic Year 2023, Semester 1*
+> C++ Project • Academic Year 2023, Semester 1
