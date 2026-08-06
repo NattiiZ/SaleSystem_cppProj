@@ -1,16 +1,16 @@
-Product            Price		Stock
+Product          Price   Stock
 
-T-Shirt           100.00		  123
-Shirt             150.00		   90
-Jacket            200.00		   82
-Suit             1000.00		   91
+T-Shirt         100.00        87
+Shirt           150.00       118
+Jacket          200.00       121
+Suit           1000.00        79
 
-Shorts            100.00		   79
-Trousers          175.00		  106
-Jeans             625.00		   98
-Skirt             150.00		  109
+Shorts          100.00        97
+Trousers        175.00        81
+Jeans           625.00        76
+Skirt           150.00        90
 
-Sneaker           350.00		  121
-Sandals           125.00		  120
-High-heels        325.00		   95
-Boots             125.00		  101
+Sneaker         350.00        99
+Sandals         125.00        81
+High-heels      325.00       109
+Boots           125.00       107
